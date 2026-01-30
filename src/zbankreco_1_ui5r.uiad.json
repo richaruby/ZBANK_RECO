@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Bank reconcilliation"
+  },
+  "ui5AppDetails": {
+    "appId": "zbankreco1"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_CBC7E046425E2F030B2E0A8F88BE14D8B5D6165B_TM",
+    "semanticObject": "zbankreco_1",
+    "action": "zbankreco_1",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_CBC7E046425E2F030B2E0A8F88BE14D8B5D6165B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Bank reconcilliation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'service definiton for bank records'
+define service ZSD_BANKRECO {
+  expose ZCE_BANKRECO;
+}
